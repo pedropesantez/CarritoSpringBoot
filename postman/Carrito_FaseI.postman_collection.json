@@ -1,0 +1,3064 @@
+{
+  "info": {
+    "name": "Carrito de compras - Fase I (P1-P19)",
+    "description": "Peticiones de las pruebas P1 a P19. Ejecutarlas en orden, sobre una base vacía (borrar la carpeta data/ antes de iniciar la aplicación). La prueba P20 se hace en la consola de H2.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "P1 Registrar clientes",
+      "description": "Registrar al menos cinco clientes.",
+      "item": [
+        {
+          "name": "P1.1 Registrar cliente 0100000001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el cliente registrado\", () => pm.expect(r.identificacion === \"0100000001\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0100000001\",\n  \"nombres\": \"Ana Lucía\",\n  \"apellidos\": \"Torres Vega\",\n  \"correo\": \"ana.torres@example.com\",\n  \"direccion\": \"Av. Solano 1-20, Cuenca\",\n  \"telefono\": \"0990000001\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P1.2 Registrar cliente 0100000002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el cliente registrado\", () => pm.expect(r.identificacion === \"0100000002\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0100000002\",\n  \"nombres\": \"Luis Alberto\",\n  \"apellidos\": \"Mora Torres\",\n  \"correo\": \"luis.mora@example.com\",\n  \"direccion\": \"Calle Larga 5-40, Cuenca\",\n  \"telefono\": \"0990000002\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P1.3 Registrar cliente 0100000003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el cliente registrado\", () => pm.expect(r.identificacion === \"0100000003\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0100000003\",\n  \"nombres\": \"María José\",\n  \"apellidos\": \"Vega Ortiz\",\n  \"correo\": \"maria.vega@example.com\",\n  \"direccion\": \"Av. Loja 3-15, Cuenca\",\n  \"telefono\": \"0990000003\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P1.4 Registrar cliente 0100000004",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el cliente registrado\", () => pm.expect(r.identificacion === \"0100000004\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0100000004\",\n  \"nombres\": \"Carlos Andrés\",\n  \"apellidos\": \"Pérez León\",\n  \"correo\": \"carlos.perez@example.com\",\n  \"direccion\": \"Av. Remigio Crespo 2-10, Cuenca\",\n  \"telefono\": \"0990000004\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P1.5 Registrar cliente 0100000005",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el cliente registrado\", () => pm.expect(r.identificacion === \"0100000005\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacion\": \"0100000005\",\n  \"nombres\": \"Mariana\",\n  \"apellidos\": \"Salazar Ruiz\",\n  \"correo\": \"mariana.salazar@example.com\",\n  \"direccion\": \"Calle Bolívar 8-33, Cuenca\",\n  \"telefono\": \"0990000005\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P2 Actualizar clientes",
+      "description": "Actualizar la información de dos clientes.",
+      "item": [
+        {
+          "name": "P2.1 Actualizar correo y teléfono de 0100000001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Correo y teléfono actualizados\", () => pm.expect(r.correo === \"ana.torres.nuevo@example.com\" && r.telefono === \"0980000001\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000001",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000001"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombres\": \"Ana Lucía\",\n  \"apellidos\": \"Torres Vega\",\n  \"correo\": \"ana.torres.nuevo@example.com\",\n  \"direccion\": \"Av. Solano 1-20, Cuenca\",\n  \"telefono\": \"0980000001\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P2.2 Actualizar dirección de 0100000002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Dirección actualizada\", () => pm.expect(r.direccion === \"Av. Ordóñez Lasso 7-77, Cuenca\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000002",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000002"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombres\": \"Luis Alberto\",\n  \"apellidos\": \"Mora Torres\",\n  \"correo\": \"luis.mora@example.com\",\n  \"direccion\": \"Av. Ordóñez Lasso 7-77, Cuenca\",\n  \"telefono\": \"0990000002\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P3 Consultar clientes por identificación",
+      "description": "Consultar dos clientes.",
+      "item": [
+        {
+          "name": "P3.1 Consultar cliente 0100000001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cliente correcto y ya actualizado\", () => pm.expect(r.apellidos === \"Torres Vega\" && r.telefono === \"0980000001\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000001",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000001"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P3.2 Consultar cliente 0100000003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cliente correcto\", () => pm.expect(r.apellidos === \"Vega Ortiz\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000003",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000003"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P4 Listar clientes",
+      "description": "Listado completo.",
+      "item": [
+        {
+          "name": "P4 Listar todos los clientes",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve 0100000001, 0100000002, 0100000003, 0100000004, 0100000005\", () => pm.expect(JSON.stringify(r.map(x => x.identificacion).sort()) === JSON.stringify([\"0100000001\", \"0100000002\", \"0100000003\", \"0100000004\", \"0100000005\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P5 Buscar clientes",
+      "description": "Búsquedas parciales por nombres y por apellidos.",
+      "item": [
+        {
+          "name": "P5.1 Buscar por nombres: mar",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve 0100000003, 0100000005\", () => pm.expect(JSON.stringify(r.map(x => x.identificacion).sort()) === JSON.stringify([\"0100000003\", \"0100000005\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/buscar?texto=mar",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "texto",
+                  "value": "mar"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P5.2 Buscar por apellidos: torres",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve 0100000001, 0100000002\", () => pm.expect(JSON.stringify(r.map(x => x.identificacion).sort()) === JSON.stringify([\"0100000001\", \"0100000002\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/buscar?texto=torres",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "texto",
+                  "value": "torres"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P6 Registrar productos",
+      "description": "Registrar al menos diez productos.",
+      "item": [
+        {
+          "name": "P6.1 Registrar producto P001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P001\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P001\",\n  \"nombre\": \"Laptop Lenovo IdeaPad\",\n  \"descripcion\": \"Laptop de 15 pulgadas, 16 GB de RAM\",\n  \"precio\": 850.0,\n  \"cantidadDisponible\": 10\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.2 Registrar producto P002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P002\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P002\",\n  \"nombre\": \"Mouse inalámbrico\",\n  \"descripcion\": \"Mouse óptico con receptor USB\",\n  \"precio\": 15.5,\n  \"cantidadDisponible\": 50\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.3 Registrar producto P003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P003\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P003\",\n  \"nombre\": \"Teclado mecánico\",\n  \"descripcion\": \"Teclado mecánico en español\",\n  \"precio\": 45.9,\n  \"cantidadDisponible\": 30\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.4 Registrar producto P004",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P004\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P004\",\n  \"nombre\": \"Monitor 24 pulgadas\",\n  \"descripcion\": \"Monitor Full HD con HDMI\",\n  \"precio\": 180.0,\n  \"cantidadDisponible\": 15\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.5 Registrar producto P005",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P005\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P005\",\n  \"nombre\": \"Audífonos Bluetooth\",\n  \"descripcion\": \"Audífonos con cancelación de ruido\",\n  \"precio\": 60.0,\n  \"cantidadDisponible\": 25\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.6 Registrar producto P006",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P006\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P006\",\n  \"nombre\": \"Memoria USB 64 GB\",\n  \"descripcion\": \"Memoria USB 3.0\",\n  \"precio\": 9.99,\n  \"cantidadDisponible\": 100\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.7 Registrar producto P007",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P007\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P007\",\n  \"nombre\": \"Disco SSD 1 TB\",\n  \"descripcion\": \"Disco sólido NVMe\",\n  \"precio\": 95.0,\n  \"cantidadDisponible\": 20\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.8 Registrar producto P008",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P008\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P008\",\n  \"nombre\": \"Cámara web HD\",\n  \"descripcion\": \"Cámara 1080p con micrófono\",\n  \"precio\": 35.25,\n  \"cantidadDisponible\": 18\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.9 Registrar producto P009",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P009\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P009\",\n  \"nombre\": \"Impresora multifunción\",\n  \"descripcion\": \"Impresora, copiadora y escáner\",\n  \"precio\": 210.0,\n  \"cantidadDisponible\": 8\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P6.10 Registrar producto P010",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve el producto registrado\", () => pm.expect(r.codigo === \"P010\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigo\": \"P010\",\n  \"nombre\": \"Mouse gamer\",\n  \"descripcion\": \"Mouse de 7200 DPI con luces RGB\",\n  \"precio\": 29.99,\n  \"cantidadDisponible\": 40\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P7 Actualizar productos",
+      "description": "Actualizar precio y cantidad de dos productos.",
+      "item": [
+        {
+          "name": "P7.1 Actualizar precio y cantidad de P001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Precio 799.99 y cantidad 12\", () => pm.expect(r.precio === 799.99 && r.cantidadDisponible === 12).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos/P001",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "P001"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Laptop Lenovo IdeaPad\",\n  \"descripcion\": \"Laptop de 15 pulgadas, 16 GB de RAM\",\n  \"precio\": 799.99,\n  \"cantidadDisponible\": 12\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P7.2 Actualizar precio y cantidad de P005",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Precio 54.50 y cantidad 35\", () => pm.expect(r.precio === 54.5 && r.cantidadDisponible === 35).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/productos/P005",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "P005"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Audífonos Bluetooth\",\n  \"descripcion\": \"Audífonos con cancelación de ruido\",\n  \"precio\": 54.5,\n  \"cantidadDisponible\": 35\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P8 Consultar productos por código",
+      "description": "Consultar dos productos.",
+      "item": [
+        {
+          "name": "P8.1 Consultar producto P001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto correcto y ya actualizado\", () => pm.expect(r.codigo === \"P001\" && r.precio === 799.99).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos/P001",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "P001"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P8.2 Consultar producto P004",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto correcto\", () => pm.expect(r.nombre === \"Monitor 24 pulgadas\").to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos/P004",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "P004"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P9 Listar productos",
+      "description": "Catálogo completo.",
+      "item": [
+        {
+          "name": "P9 Listar todos los productos",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P001, P002, P003, P004, P005, P006, P007, P008, P009, P010\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P001\", \"P002\", \"P003\", \"P004\", \"P005\", \"P006\", \"P007\", \"P008\", \"P009\", \"P010\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P10 Buscar productos por nombre",
+      "description": "Dos búsquedas parciales.",
+      "item": [
+        {
+          "name": "P10.1 Buscar por nombre: mouse",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P002, P010\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P002\", \"P010\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos/buscar?nombre=mouse",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "mouse"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P10.2 Buscar por nombre: lap",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P001\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P001\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos/buscar?nombre=lap",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "nombre",
+                  "value": "lap"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P11 Consultar por rango de precios",
+      "description": "Dos rangos diferentes.",
+      "item": [
+        {
+          "name": "P11.1 Precio entre 10 y 50",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P002, P003, P008, P010\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P002\", \"P003\", \"P008\", \"P010\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos/precio?min=10&max=50",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "precio"
+              ],
+              "query": [
+                {
+                  "key": "min",
+                  "value": "10"
+                },
+                {
+                  "key": "max",
+                  "value": "50"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P11.2 Precio entre 100 y 900",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P001, P004, P009\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P001\", \"P004\", \"P009\"])).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos/precio?min=100&max=900",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "precio"
+              ],
+              "query": [
+                {
+                  "key": "min",
+                  "value": "100"
+                },
+                {
+                  "key": "max",
+                  "value": "900"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P12 Crear carritos",
+      "description": "Cinco carritos distribuidos entre tres clientes. Cada petición guarda el id recibido en una variable (carrito1 a carrito5).",
+      "item": [
+        {
+          "name": "P12.1 Crear carrito 1 para 0100000001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.collectionVariables.set(\"carrito1\", r.id);",
+                  "pm.test(\"Asociado a su cliente y con fecha de creación\", () => pm.expect(r.cliente.identificacion === \"0100000001\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacionCliente\": \"0100000001\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P12.2 Crear carrito 2 para 0100000001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.collectionVariables.set(\"carrito2\", r.id);",
+                  "pm.test(\"Asociado a su cliente y con fecha de creación\", () => pm.expect(r.cliente.identificacion === \"0100000001\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacionCliente\": \"0100000001\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P12.3 Crear carrito 3 para 0100000002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.collectionVariables.set(\"carrito3\", r.id);",
+                  "pm.test(\"Asociado a su cliente y con fecha de creación\", () => pm.expect(r.cliente.identificacion === \"0100000002\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacionCliente\": \"0100000002\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P12.4 Crear carrito 4 para 0100000002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.collectionVariables.set(\"carrito4\", r.id);",
+                  "pm.test(\"Asociado a su cliente y con fecha de creación\", () => pm.expect(r.cliente.identificacion === \"0100000002\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacionCliente\": \"0100000002\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P12.5 Crear carrito 5 para 0100000003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.collectionVariables.set(\"carrito5\", r.id);",
+                  "pm.test(\"Asociado a su cliente y con fecha de creación\", () => pm.expect(r.cliente.identificacion === \"0100000003\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"identificacionCliente\": \"0100000003\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P13 Agregar productos a los carritos",
+      "description": "Tres productos por carrito, con productos comunes entre carritos.",
+      "item": [
+        {
+          "name": "P13.1 Carrito 1: agregar 1 de P001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P001\" && r.cantidad === 1).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P001\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.2 Carrito 1: agregar 2 de P002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P002\" && r.cantidad === 2).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P002\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.3 Carrito 1: agregar 1 de P003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P003\" && r.cantidad === 1).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P003\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.4 Carrito 2: agregar 5 de P002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P002\" && r.cantidad === 5).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito2}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito2}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P002\",\n  \"cantidad\": 5\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.5 Carrito 2: agregar 2 de P004",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P004\" && r.cantidad === 2).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito2}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito2}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P004\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.6 Carrito 2: agregar 10 de P006",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P006\" && r.cantidad === 10).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito2}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito2}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P006\",\n  \"cantidad\": 10\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.7 Carrito 3: agregar 2 de P001",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P001\" && r.cantidad === 2).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito3}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito3}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P001\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.8 Carrito 3: agregar 1 de P005",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P005\" && r.cantidad === 1).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito3}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito3}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P005\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.9 Carrito 3: agregar 3 de P007",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P007\" && r.cantidad === 3).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito3}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito3}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P007\",\n  \"cantidad\": 3\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.10 Carrito 4: agregar 4 de P003",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P003\" && r.cantidad === 4).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito4}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito4}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P003\",\n  \"cantidad\": 4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.11 Carrito 4: agregar 1 de P008",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P008\" && r.cantidad === 1).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito4}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito4}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P008\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.12 Carrito 4: agregar 2 de P010",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P010\" && r.cantidad === 2).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito4}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito4}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P010\",\n  \"cantidad\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.13 Carrito 5: agregar 1 de P002",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P002\" && r.cantidad === 1).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito5}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito5}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P002\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.14 Carrito 5: agregar 1 de P007",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P007\" && r.cantidad === 1).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito5}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito5}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P007\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P13.15 Carrito 5: agregar 1 de P009",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 201\", () => pm.response.to.have.status(201));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Producto y cantidad correctos\", () => pm.expect(r.codigo === \"P009\" && r.cantidad === 1).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito5}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito5}}",
+                "productos"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"codigoProducto\": \"P009\",\n  \"cantidad\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P14 Actualizar cantidad en un solo carrito",
+      "description": "P002 está en los carritos 1 y 2. Se cambia solo en el carrito 1.",
+      "item": [
+        {
+          "name": "P14.1 Antes: productos del carrito 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"P002 tiene cantidad 2\", () => pm.expect(r.find(x => x.codigo === \"P002\").cantidad === 2).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P14.2 Antes: productos del carrito 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"P002 tiene cantidad 5\", () => pm.expect(r.find(x => x.codigo === \"P002\").cantidad === 5).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito2}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito2}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P14.3 Cambiar P002 a 8 en el carrito 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cantidad 8\", () => pm.expect(r.cantidad === 8).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}/productos/P002",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}",
+                "productos",
+                "P002"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"cantidad\": 8\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P14.4 Después: carrito 1 cambió",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"P002 tiene cantidad 8\", () => pm.expect(r.find(x => x.codigo === \"P002\").cantidad === 8).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P14.5 Después: carrito 2 no cambió",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"P002 tiene cantidad 5\", () => pm.expect(r.find(x => x.codigo === \"P002\").cantidad === 5).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito2}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito2}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P15 Listar carritos",
+      "description": "Listado de los cinco carritos.",
+      "item": [
+        {
+          "name": "P15 Listar todos los carritos",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Hay cinco carritos\", () => pm.expect(r.length === 5).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P16 Consultar carritos por cliente",
+      "description": "Los tres clientes con carritos y uno sin carritos.",
+      "item": [
+        {
+          "name": "P16.1 Carritos de 0100000001 (2)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve 2 y todos son del cliente\", () => pm.expect(r.length === 2 && r.every(x => x.cliente.identificacion === \"0100000001\")).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000001/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000001",
+                "carritos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P16.2 Carritos de 0100000002 (2)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve 2 y todos son del cliente\", () => pm.expect(r.length === 2 && r.every(x => x.cliente.identificacion === \"0100000002\")).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000002/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000002",
+                "carritos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P16.3 Carritos de 0100000003 (1)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve 1 y todos son del cliente\", () => pm.expect(r.length === 1 && r.every(x => x.cliente.identificacion === \"0100000003\")).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000003/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000003",
+                "carritos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P16.4 Carritos de 0100000004 (ninguno)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Devuelve 0 y todos son del cliente\", () => pm.expect(r.length === 0 && r.every(x => x.cliente.identificacion === \"0100000004\")).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/0100000004/carritos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "0100000004",
+                "carritos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P17 Consultar cada carrito",
+      "description": "Información del carrito, su cliente y fecha de creación.",
+      "item": [
+        {
+          "name": "P17.1 Consultar carrito 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cliente y fecha correctos\", () => pm.expect(r.cliente.identificacion === \"0100000001\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P17.2 Consultar carrito 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cliente y fecha correctos\", () => pm.expect(r.cliente.identificacion === \"0100000001\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito2}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito2}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P17.3 Consultar carrito 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cliente y fecha correctos\", () => pm.expect(r.cliente.identificacion === \"0100000002\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito3}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito3}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P17.4 Consultar carrito 4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cliente y fecha correctos\", () => pm.expect(r.cliente.identificacion === \"0100000002\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito4}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito4}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P17.5 Consultar carrito 5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Cliente y fecha correctos\", () => pm.expect(r.cliente.identificacion === \"0100000003\" && !!r.fechaCreacion).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito5}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito5}}"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P18 Consultar productos de cada carrito",
+      "description": "Código, nombre, precio unitario y cantidad.",
+      "item": [
+        {
+          "name": "P18.1 Productos del carrito 1",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P001, P002, P003\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P001\", \"P002\", \"P003\"])).to.be.true);",
+                  "pm.test(\"Incluye nombre, precio unitario y cantidad\", () => pm.expect(r.every(x => x.nombre && x.precioUnitario > 0 && x.cantidad > 0)).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito1}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito1}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P18.2 Productos del carrito 2",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P002, P004, P006\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P002\", \"P004\", \"P006\"])).to.be.true);",
+                  "pm.test(\"Incluye nombre, precio unitario y cantidad\", () => pm.expect(r.every(x => x.nombre && x.precioUnitario > 0 && x.cantidad > 0)).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito2}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito2}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P18.3 Productos del carrito 3",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P001, P005, P007\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P001\", \"P005\", \"P007\"])).to.be.true);",
+                  "pm.test(\"Incluye nombre, precio unitario y cantidad\", () => pm.expect(r.every(x => x.nombre && x.precioUnitario > 0 && x.cantidad > 0)).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito3}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito3}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P18.4 Productos del carrito 4",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P003, P008, P010\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P003\", \"P008\", \"P010\"])).to.be.true);",
+                  "pm.test(\"Incluye nombre, precio unitario y cantidad\", () => pm.expect(r.every(x => x.nombre && x.precioUnitario > 0 && x.cantidad > 0)).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito4}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito4}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P18.5 Productos del carrito 5",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 200\", () => pm.response.to.have.status(200));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Solo devuelve P002, P007, P009\", () => pm.expect(JSON.stringify(r.map(x => x.codigo).sort()) === JSON.stringify([\"P002\", \"P007\", \"P009\"])).to.be.true);",
+                  "pm.test(\"Incluye nombre, precio unitario y cantidad\", () => pm.expect(r.every(x => x.nombre && x.precioUnitario > 0 && x.cantidad > 0)).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/{{carrito5}}/productos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "{{carrito5}}",
+                "productos"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "P19 Recursos inexistentes",
+      "description": "Cliente, producto y carrito que no existen.",
+      "item": [
+        {
+          "name": "P19.1 Cliente inexistente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 404\", () => pm.response.to.have.status(404));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Incluye el mensaje de error\", () => pm.expect(!!r.error).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/clientes/9999999999",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "clientes",
+                "9999999999"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P19.2 Producto inexistente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 404\", () => pm.response.to.have.status(404));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Incluye el mensaje de error\", () => pm.expect(!!r.error).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productos/P999",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productos",
+                "P999"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "P19.3 Carrito inexistente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Código 404\", () => pm.response.to.have.status(404));",
+                  "const r = pm.response.json();",
+                  "pm.test(\"Incluye el mensaje de error\", () => pm.expect(!!r.error).to.be.true);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/carritos/9999",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "carritos",
+                "9999"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8081/api/v1"
+    },
+    {
+      "key": "carrito1",
+      "value": ""
+    },
+    {
+      "key": "carrito2",
+      "value": ""
+    },
+    {
+      "key": "carrito3",
+      "value": ""
+    },
+    {
+      "key": "carrito4",
+      "value": ""
+    },
+    {
+      "key": "carrito5",
+      "value": ""
+    }
+  ]
+}
